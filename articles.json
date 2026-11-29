@@ -1,5 +1,96 @@
 [
   {
+    "title": "Why you forget English words and how to fix it – level 3",
+    "paragraphs": [
+      "Many students try to memorize English words and feel frustrated when they forget them. They repeat vocabulary again and again, but the effect is temporary. The issue isn’t memory.",
+      "It is the learning strategy. Words without context are difficult to keep. The brain needs connections to store information effectively. Stories create those connections. They give words meaning and."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "1990 Stanley Cup Final",
+    "paragraphs": [
+      "The Edmonton Oilers defeated the Boston Bruins in five games, capturing their fifth Stanley Cup Championship. Game five was played on May 24, 1990 at the Boston Garden in Boston, Massachusetts.",
+      "This victory marked the first time the Oilers would win the Stanley Cup without Wayne Gretzky.",
+      "The victory also became the first time the Oilers would win the Stanley Cup on the road, away from Northlands Coliseum.",
+      "Game one in Boston would eventually be settled in the third overtime period when Petr Klima scored at 15:13 for the Oilers. The final score of game one was 3 to 2 for Edmonton.",
+      "The Oilers Bill Ranford was awarded the Conn Smythe Trophy, honoring him as the most valuable player of the 1990 Stanley Cup Playoffs."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Photocatalysis",
+    "paragraphs": [
+      "Photocatalysis is using light as a catalyst to increase the rate of a photoreaction. Most known photoreactions begin when light creates a free radical in the reaction system.",
+      "Light can have a lot of energy and is able to break chemical bonds. For example some things fade or lose their color when left in sunlight.",
+      "When light breaks the chemical bonds, free radicals are produced. A free radical is a molecule, atom or an ion that needs an electron.",
+      "The free radical will take electrons from other molecules or atoms and this starts chemical reactions. == Terms and background == Photo- is a prefix showing that light is involved.",
+      "Photolysis is when light cuts (breaks bonds) of a molecule. In a chemical reaction there are reactants also called reagents that you begin with. Once the reaction takes place you have products.",
+      "In the example below methane (CH4) and oxygen (O2) are the reactants and carbon dioxide (CO2) and water (H2O) are the products."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Konstantin Novoselov",
+    "paragraphs": [
+      "Sir Konstantin Sergeevich Novoselov (Russian: Константи́н Серге́евич Новосёлов, IPA: [kənstɐnʲˈtʲin sʲɪrˈɡʲe(j)ɪvʲɪtɕ nəvɐˈsʲɵləf]; born 23 August 1974) is a Russian-British physicist.",
+      "He is a Professor at the Centre for Advanced 2D Materials, National University of Singapore. His work on graphene with Andre Geim won them the Nobel Prize in Physics in 2010.",
+      "He was elected a member of the Academia Europaea in 2015."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Diastereomer",
+    "paragraphs": [
+      "Diastereomers (also called diastereoisomers) are stereoisomers which are not enantiomers.",
+      "They are molecules which have the same atoms and bonds but different stereochemistry in at least one, but not all, of their chiral centres.",
+      "Diastereomers can have very different properties even though they look similar.",
+      "This is different from enantiomers, that have exactly the same properties except when in a chiral environment like the human body.",
+      "Every chiral centre in a molecule has two possible ways of putting the groups in space. With only one chiral centre, there are two enantiomers.",
+      "With two chiral centres, you can form 4 different isomers. When all chiral centres are changed at the same time, two pairs of enantiomers are formed."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Darkroom",
+    "paragraphs": [
+      "The darkroom is a room where photographic film and paper is handled and developed. It is kept dark to prevent undeveloped film or paper from being exposed to light, which would erase the image.",
+      "Darkrooms that are used for handling orthochromatic (blue-sensitive) film and black and white paper can be illuminated with a red or yellow safelight.",
+      "Darkrooms used for handling color film and paper, and panchromatic black and white film (films sensitive to all colors) must be kept completely dark."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Pressurized heavy-water reactor",
+    "paragraphs": [
+      "A pressurized heavy-water reactor (PHWR) is a nuclear reactor developed by Canada. It commonly uses uranium as its fuel. It uses heavy water (deuterium oxide D2O) as its coolant and neutron moderator.",
+      "The heavy water coolant is kept under pressure. This allows it to be heated to higher temperatures without boiling.",
+      "While heavy water is a lot more expensive than ordinary water, it creates greatly enhanced neutron economy.",
+      "This allows the reactor to operate without fuel-enrichment facilities (offsetting the additional expense of the heavy water)."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Sophie Germain",
+    "paragraphs": [
+      "Marie-Sophie Germain (April 1, 1776 – June 27, 1831) was a French mathematician, physicist, and philosopher who made important contributions to differential geometry and number theory.",
+      "She was born in 1776 in an era of revolution. In many ways Sophie embodied the spirit of revolution into which she was born.",
+      "She was a middle-class female who went against the wishes of her family and the social prejudices of the time to become a highly recognized mathematician.",
+      "It took a long time for her to be recognized and appreciated for her contributions to the field of mathematics, but she did not give up.",
+      "Even today, it is felt that she was never given as much credit as she was due for the contributions she made in number theory and mathematical physics because she was a woman.",
+      "== Early life == Sophie Germain was born in Paris. Her family was quite wealthy. Her father was a merchant and later became director of the Bank of France."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "title": "Final Fantasy X",
+    "paragraphs": [
+      "Final Fantasy X is a fantasy role-playing video game made by Square Enix. It is the 10th game in the Final Fantasy video game series.",
+      "The game was released in 2001, and is the first Final Fantasy game that was made for the Sony PlayStation 2 video game console."
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
     "title": "Paul Reiser",
     "paragraphs": [
       "Paul Reiser (born March 30, 1957) is a Jewish American comedian, actor, model, composer, television personality and writer, author and musician.",
@@ -2847,91 +2938,6 @@
       "== Life in the United States == In 1841, when he was 14 years old , the fishing boat he worked on ran into a storm and was turned over. He and the people with him were on the ocean for five days.",
       "They landed on an island in the middle of the Pacific Ocean where no people lived. They spent 143 days on that island. An American ship passed by the island and John Manjiro and the others were saved.",
       "At this time, Japan was a closed country. The American ship or any non-Japanese ship could not enter Japan."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "LaFayette, Georgia",
-    "paragraphs": [
-      "LaFayette ( luh-FAY-et) is a city in, and the county seat of, Walker County, Georgia, United States. As of the 2020, the city's population was 6,888. It was founded as Chattooga.",
-      "== References == == Other websites == City of LaFayette catwalkchatt. com The website for the Walker County Messenger, the county newspaper since 1877."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "Ammerland",
-    "paragraphs": [
-      "Ammerland is a district in Lower Saxony, Germany. It is bounded by (from the east and clockwise) the city of Oldenburg and the districts of Oldenburg, Cloppenburg, Leer, Friesland and Wesermarsch.",
-      "== Geography == The central point of the district is the Zwischenahner Meer near the resort town of Bad Zwischenahn, a lake with an area of 5.",
-      "5 km2 (Meer is the German word for \"sea\", but in the local Low German, as in Dutch, it means \"lake\")."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "Computers in Singapore hospitals stop working – level 3",
-    "paragraphs": [
-      "A nine-and-a-half-hour IT outage that disrupted Singapore’s public healthcare clusters on October 13 was caused by a preventable error by an IT contractor.",
-      "Senior Minister of State for Health told Parliament that the service provider failed to complete a required security update to the system.",
-      "The disruption affected appointment bookings, medication dispensing, and billing across three major healthcare."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "A footballer dies – level 3",
-    "paragraphs": [
-      "Tragedy has struck Spanish football following the death of Tenerife striker Jesús de Miguel at the age of 30.",
-      "The forward suffered severe head and chest injuries during a heavy collision with FC Andorra’s goalkeeper, who was sent off for the challenge.",
-      "De Miguel collapsed on the pitch and received emergency treatment while visibly shaken players and fans."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "Adenomera lutzi",
-    "paragraphs": [
-      "Lutz's tropical bullfrog or Lutz's thin-toed frog (Adenomera lutzi) is a frog. It lives in Guyana.",
-      "== Home == This frog is awake mostly at night This frog lives in forests that have never been cut down. Scientists have seen it between 430 and 1,500 m (1,410 and 4,920 ft) meters above sea level.",
-      "Scientists have seen these frogs in protected places, for example Kaieteur National Park. == Danger == Scientists from the IUCN say this frog is in danger of dying out.",
-      "Part of its home is far from human beings, but it is in danger where people who dig for gold, even in protected parts."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "Darden Restaurants",
-    "paragraphs": [
-      "Darden Restaurants is an American multi-brand restaurant operator. It is headquartered in Orlando, Florida. It has more than 1,800 restaurant locations and more than 175,000 employees.",
-      "It is the world's largest full-service restaurant company."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "Scheveningen",
-    "paragraphs": [
-      "Scheveningen is one of the eight districts of The Hague, Netherlands. Scheveningen is a modern seaside resort with a long sandy beach and a pier. It is 6 kilometers away from the center.",
-      "The harbour is used both for fishing and tourism."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "IBC News and Public Affairs",
-    "paragraphs": [
-      "IBC News and Public Affairs, also known on-air as IBC News (formerly IBC News and Current Affairs), is the news and public affairs division of the Philippine government media company Intercontinental Broadcasting Corporation.",
-      "It is headquartered at the IBC Compound in Capitol Hills Drive, Diliman, Quezon City, Metro Manila, Philippines.",
-      "IBC News and Public Affairs generates news, public service, infotainment, and entertainment output for IBC's media assets including it's namesake network, IBC News Network, IBC Plus and other television stations, radio through DWAN 1206 AM and the Radyo Budyong regional network, digital television through Congress TV and DWAN TV, internationally through Global IBC, IBC News Network International, news websites news.",
-      "== History == === News division === The IBC News division traces it's origin from the Inter–Island Broadcasting Corporation, established by Dick Baldwin and Andrés Soriano, Sr. in 1959.",
-      "Proper news programming on TV would begin in 1960 with their two English–language newscasts TV 13 News on primetime, After Movie News on late nights and Top 13 News Report on weekends with Louie Eugenio as it's first anchor, which depended mostly on news reports.",
-      "It followed up with Mayor Villegas Reports, co-produced with the Manila city government; and National Television News (in English) featuring future NewsWatch anchor Harry Gasser."
-    ],
-    "fetchedAt": "2026-11-10"
-  },
-  {
-    "title": "Foster's Home for Imaginary Friends (video game)",
-    "paragraphs": [
-      "Foster's Home for Imaginary Friends is a video game developed and published by Crave Entertainment and released for the Game Boy Advance line of handhelds on October 17, 2006.",
-      "The game is based on the animated series with the same name. == Gameplay == The player controls Mac or Bloo. Both characters can throw paper balls, and you barely have to do that.",
-      "Mostly you spend time collecting items to complete objectives.",
-      "There are also three boss battles with Terrence, who mostly fires his slingshot and is accompinied by another enemy in the second and third battles. Mac and Bloo both have different abilities.",
-      "Mac can slingshot paper balls (but only after the first fight with Terrence), double-jump to reach higher platforms, and duck to avoid flying objects.",
-      "Bloo can roll his body into a ball to get into narrow spaces. Both of them have the abilities to slide down banisters, launch paper balls, talk to non-playable characters, and hide from enemies."
     ],
     "fetchedAt": "2026-11-10"
   }
