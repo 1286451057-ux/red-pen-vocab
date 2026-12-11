@@ -1,5 +1,113 @@
 [
   {
+    "title": "AI is changing math – level 3",
+    "paragraphs": [
+      "AI has become remarkably skilled at proving precisely stated mathematical conjectures, outperforming human mathematicians in certain areas and even producing a recent proof of the famous Riemann Hypothesis.",
+      "This rapid progress has left some researchers anxious that their profession could become obsolete. However, leading mathematicians argue that mathematics is not simply about generating correct proofs."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "A farm helps people eat well – level 3",
+    "paragraphs": [
+      "In the Paris suburb of Romainville, an urban farm brings the community together. The place offers jobs, learning activities, and fresh food at fair prices.",
+      "Families, older people, and children all use the space, and many local people say it improves life in the area. The farm also runs events where people can meet and feel part of."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Norway’s new gender quotas for universities – level 1",
+    "paragraphs": [
+      "Norway is making a new rule to help more men go to university. Today, over 60% of university students in Norway are women. In subjects like nursing and psychology, almost all students are women.",
+      "Soon, universities can save 20% of places for men, even when women have better school grades. Across many rich countries, more women than men."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Egypt’s pyramid restoration – level 3",
+    "paragraphs": [
+      "Renovation work on Egypt’s Menkaure Pyramid, which sits beside the Sphinx and the larger Khafre and Cheops pyramids at Giza, specifically the reinstallation of a granite layer, has sparked controversy.",
+      "Mostafa Waziri, the head of Egypt’s Supreme Council of Antiquities, shared a video of workers setting granite blocks on the pyramid’s base, deeming it ‘the project of the."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Clodomiro Picado",
+    "paragraphs": [
+      "Clodomiro Picado Twight (April 17, 1887 - May 16, 1944) was a Nicaraguan born Costa Rican biologist. Picado may have been the first to have learned about penicillin.",
+      "== Early life and education == Picado was born in San Marcos, Nicaragua but moved, with his parents, to Costa Rica in 1890.",
+      "In 1908, Picado won a scholarship of the Costa Rican Congress to study in Paris, France.",
+      "In 1913, he finished his university studies in La Sorbonne, where he earned his BSc in zoology and botany, as well as a doctorate degree.",
+      "In the same year, he came back to Costa Rica to run the laboratory of San Juan de Dios Hospital. At the same time, he was teaching sciences at San Luis Gónzaga School in Cartago city.",
+      "== Discoveries == Sir Alexander Fleming, a Scottish scientist, is commonly said to be the person who learned about the antibacterial attacks of a fungus known as Penicillium notatum in 1928."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "FLAC",
+    "paragraphs": [
+      "FLAC (which stands for Free Lossless Audio Codec) is a way to code audio files. It makes those audio files smaller, without affecting the sound quality.",
+      "It is unlike MP3, because when encoding audio using an MP3 encoder, information is lost and cannot be recovered. When a FLAC file is decoded, it will be identical to the original raw audio.",
+      "Uncompressed PCM (pulse code modulation) is another way to code audio files that is identical to the original raw audio, but FLAC makes files smaller, while PCM does not.",
+      "FLAC is the most common lossless audio codec.",
+      "Lossy encoders, such as MP3 encoders will generate smaller files than lossless encoders such as FLAC, although with a lossy codec the decoder's output will not be exactly identical to the encoder's input, although with a decent encoder at sufficient bitrate, it will be extremely close."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Pinkfong",
+    "paragraphs": [
+      "Pinkfong is a South Korean children's educational branch.",
+      "It started as an application produced by The Pinkfong Company, and has since advanced into various fields such as nursery rhymes, musicals, games, and animation.",
+      "The \"Pinkfong Baby Shark - Kids' Songs & Stories\" Youtube channel was launched on 13 December 2011. == Related pages == Baby Shark Pinkfong Wonderstar Go, Dog. Go!"
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Noguera",
+    "paragraphs": [
+      "Noguera may refer to: Noguera (comarca), one of the Comarques of Catalonia (Spain) Noguera Pallaresa an Noguera Ribagorçana, rivers tributary to the river Segre, in Catalonia, Spain.",
+      "Noguera de Albarracín, a town in Aragon, Spain."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Billlie",
+    "paragraphs": [
+      "Billlie (Hangul: 빌리; RR: Billi; stylized as Bi11lie or Billlǃə) is a South Korean girl group made by Mystic Story. Billlie let out their first song on November 10, 2021.",
+      "The group has seven members: Haram, Haruna, Moon Sua, Sheon, Siyoon, Sooah, and Tsuki."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Province of Valladolid",
+    "paragraphs": [
+      "Valladolid (Spanish: [baʎaðoˈlið] ()) is a province of northwest Spain, in the central part of the autonomous community of Castile and León.",
+      "It has a population of 526,223 people in a total of 225 cities. The capital is the city of Valladolid. It is bordered by the provinces of Zamora, León, Palencia, Burgos, Segovia, Ávila, and Salamanca."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Pollux",
+    "paragraphs": [
+      "Pollux may refer to: == People == Julius Pollux, also known as Ioulios Poludeukes (2nd century A.",
+      "D), a Greek rhetorician Pollux (mythology) or Polydeuces, one of the Dioscuri and twin brother of Castor == Astronomy == Pollux (star), (β Geminorum) Pollux b, exoplanet orbiting the star Pollux.",
+      "Pollux, a crater on the Saturnian moon Epimetheus == Games == Pollux, a character in the erotic anime series Words Worth Pollux (arcade game), an arcade game manufactured by Dooyong in 1991 Pollux Gamelabs, a Danish game development company.",
+      "The Pollux Engine, a game engine developed by Square-Enix for easy porting between the Wii and Nintendo DS systems, used in both versions of Final Fantasy Crystal Chronicles: Echoes of Time == Ships == SS Pollux, the name of more than one ship USS Pollux, the name of more than one United States Navy ship MS Abel Tasman was known as Pollux in 1994-1995 == Other uses == EAS Pollux, a spaceship in the television series Babylon 5 Kastor und Pollux, a complex of two towers in Frankfurt am Main, Germany Pollux, a South Devon Railway 4-4-0ST steam locomotive of the South Devon Railway Eagle class Pollux (mountain), a mountain in the Pennine Alps, in Italy and Switzerland RTV-N-15 Pollux, an experimental pulsejet-powered research missile of the U."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "title": "Gordon Christian",
+    "paragraphs": [
+      "Gordon Eugene \"Gordy\" Christian (November 21, 1927 – June 2, 2017) was an American ice hockey player. He played with the University of North Dakota from 1947 to 1950.",
+      "He was a member of the silver medal-winning 1956 United States Olympic ice hockey team. He was born in Warroad, Minnesota.",
+      "His brothers were 1960 hockey gold medalists Bill Christian and Roger Christian and his nephew was 1980 gold medalist Dave Christian.",
+      "Christian died on June 2, 2017 in Grand Forks, North Dakota at the age of 89."
+    ],
+    "fetchedAt": "2026-12-11"
+  },
+  {
     "title": "Nurse",
     "paragraphs": [
       "A nurse is a person who is trained to give care to people who are sick or injured. Nurses work with doctors and other health care workers to make patients well and to keep them fit and healthy.",
@@ -2822,124 +2930,5 @@
       "He was founder and Editor-in-Chief of Cartoonews. Lurie was born in Cairo, Egypt but raised in Greenwich, Connecticut. Lurie died on June 8, 2022 in Las Vegas, Nevada at the age of 90."
     ],
     "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Microsoft stops on Friday the 13th – level 3",
-    "paragraphs": [
-      "A major global Microsoft outage on Friday the 13th disrupted essential services for hundreds of thousands of users worldwide and affected Outlook, Teams, Microsoft 365, OneDrive, and Copilot.",
-      "At the peak of the disruption, a monitoring website recorded over 130,000 reports for Outlook and 46,000 for Microsoft 365. Microsoft said a core process on its servers became overwhelmed."
-    ],
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Nvidia boss ends – level 3",
-    "paragraphs": [
-      "Nvidia’s share price dropped sharply after its co-founder and longtime boss, Jensen Huang, suddenly resigned.",
-      "His decision followed growing pressure and a company investigation into his secret relationship with a woman suspected of spying for China.",
-      "Media reports also revealed a second affair with an executive inside Nvidia. To keep the business stable during this difficult change, the."
-    ],
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Bizarro",
-    "paragraphs": [
-      "Bizarro is a supervillain/anti-hero appearing in American comic books published by DC Comics.",
-      "The character was created by writer Otto Binder and artist George Papp as a \"mirror image\" of Superman, and first appeared in Superboy #68 (1958). Debuting in the Silver Age of Comic Books (1956 – c.",
-      "1970), the character has often been portrayed as an antagonist to Superman, though on occasion he also takes on an anti-hero role.",
-      "== Publication history == Bizarro was created by writer Otto Binder and artist George Papp, and first appeared in Superboy #68 (1958). He debuted in the Silver Age of Comic Books (1956 – c.",
-      "1970), == Fictional character biography == He was created as a result of a flawed cloning process, which resulted in a being that mirrored Superman's powers but had a distorted, opposite personality and appearance.",
-      "Bizarro's skin is typically depicted as pale or gray, and he often has a blocky, awkward demeanor, contrasting with Superman's heroic and graceful nature."
-    ],
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Radioactive waste",
-    "paragraphs": [
-      "Radioactive waste is a term used for certain substances that are radioactive and that are no longer useful. Most radioactive waste is a by-product of operating nuclear power plants.",
-      "Certain treatments in hospitals use radioactive substances. Scientists doing certain kinds of research use radioactive substances. Nuclear weapons also produce radioactive waste.",
-      "Low-level radioactive wastes are radioactive gases, solids, or liquids that give off small amounts of ionizing radiation. High-level radioactive wastes give off large amounts of ionizing radiation.",
-      "Radioactive waste is dangerous to the environment, and there are many regulations about transporting it, handling it, and processing it in such a way that the dangers are reduced.",
-      "They can contaminate water and affect the living organisms.",
-      "Storage of radioactive waste must be guaranteed for thousands of years, until it decays sufficiently to be safe to the environment and its inhabitants."
-    ],
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Blanchard, Oklahoma",
-    "paragraphs": [
-      "Blanchard is a city in Oklahoma in the United States. From the 2020 census, 8,879 people live in Blanchard. Blanchard is in an area that is growing fast, named the \"Tri-City Area\".",
-      "== History == Blanchard was made by the Canadian Valley Construction Company, and named after William G. \"Bill\" Blanchard.",
-      "Blanchard was made because they wanted to make a railroad, witch was started by the Canadian Valley Construction Company, and finished by Atchison, Topeka and Santa Fe Railway.",
-      "The town was fully made after selling off land 3 times. The Blanchard post office was made in 1906, and a court room came in 1909."
-    ],
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "John Taverner",
-    "paragraphs": [
-      "John Taverner should not be confused with the 20th-21st century British composer Sir John Tavener.",
-      "John Taverner (born about 1490 – died 18 October, 1545) was the most important English composer of his time. He was also an organist. We cannot be sure exactly when Taverner was born.",
-      "Some people think that he was a boy chorister at the church of Tattershall in Lincolnshire but his name does not appear on the list of choristers there.",
-      "People now think that he worked there later as a lay clerk.",
-      "He got a job at Cardinal College (now called Christ Church) in Oxford but he could not stay very long because King Henry VIII made lots of changes to the way people had to worship in church.",
-      "Taverner even hid some books which the king had forbidden under the floor, and he got into trouble for doing this."
-    ],
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "KFUM Örebro",
-    "paragraphs": [
-      "KFUM Örebro is an YMCA association in the town of Örebro in Sweden. It was established in 1890. In 1990 the club won the Swedish women's juniors national volleyball championship.",
-      "Between 1996 and 2001 the club won the Swedish national women's volleyball championship during six seasons in a row. The men's floorball team played in the Swedish top division during the 1990s."
-    ],
-    "fetchedAt": "2026-11-18"
-  },
-  {
-    "title": "Sweden men's national ice hockey team",
-    "paragraphs": [
-      "The Sweden men's national ice hockey team (Swedish: Sveriges herrlandslag i ishockey) represents the country of Sweden in men's ice hockey. The team started in 1920.",
-      "It won the world championships in 1953, 1957, 1962, 1987, 1991, 1992, 1998, 2006, 2013, 2017 and 2018. They also became Olympic champions in 1994 and 2006."
-    ],
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "Weinviertel",
-    "paragraphs": [
-      "The Weinviertel (Wine Quarter), also called the Viertel unter dem Manhartsberg (Quarter below the Manhartsberg), is a region in the Austrian state of Lower Austria.",
-      "The Weinviertel is the most northeastern part of (Lower) Austria. It lies above the Danube River and borders both the Czech Republic and Slovakia. The city/state of Vienna lies in the south.",
-      "It consists of low hills, which form the most western spur of the Carpathian Mountains. It is well known for its winegrowing (the biggest of Austria).",
-      "The maximum temperature in July and August is about 24 °C.",
-      "The Weinviertel comprises the following districts: Gänserndorf District Hollabrunn District (most of it) Korneuburg District Mistelbach District and: Horn District (small part in the east) Krems-Land District (small part in the east) Tulln District (northern part) == Other websites == www."
-    ],
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "List of shopping malls in Lithuania",
-    "paragraphs": [
-      "Lithuania has around 34 shopping malls with more than 10,000 m2 (110,000 sq ft) square meters of space. Another two are under construction.",
-      "== List by total floor area == The list was last updated in 09/2021."
-    ],
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "Metin Çekmez",
-    "paragraphs": [
-      "Metin Çekmez (26 July 1945 – 25 August 2021) was a Turkish actor. He had appeared in more than twenty movies. His career began in 1962.",
-      "His best known roles were in Binbir Gece as Burhan Evliyaoglu, 20 Dakkika as Necmettin Solmaz, and in Adini Feriha Koydum as Riza Yilmaz.",
-      "Çekmez died on 25 August 2021 from cancer in Aydın, Turkey at the age of 76."
-    ],
-    "fetchedAt": "2026-11-17"
-  },
-  {
-    "title": "Sidhu (caste)",
-    "paragraphs": [
-      "Sidhu is a Sikh Jat clan (got) found in Punjab. During British Raj, historians like H. A.",
-      "Rose and Alexander Cunningham note an account of local bards (bhatts), which state the clan descends from a Bhatti clan progenitor named Sidhu Rao, whom had maternal alliance with Gill Jats.",
-      "Their descendants are thus the Sidhu Jats. The Sidhu clan held sway in the Ferozepur area in the late medieval period.",
-      "Chaudhary Phul of the Sidhu-Brar clan established the Phulkian Misl, one of the misls (confederacies) of the Sikh Confederacy.",
-      "His descendants, the Phulkian Maharajas, became the kings of the princely states of Faridkot, Jind, Nabha, Malaudh and Patiala.",
-      "== People == Amandeep Sidhu Barkat Sidhu Deep Sidhu Harinder Sidhu Harry Sidhu Jagdeep Sidhu Navjot Singh Sidhu Sidhu Moose Wala Zaheer Ahmad Babar Sidhu == References == Template:Ethnic and social groups of the Punjab Sidhu is a Punjabi Jat clan (got) found in Punjab."
-    ],
-    "fetchedAt": "2026-11-17"
   }
 ]
