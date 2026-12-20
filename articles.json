@@ -1,5 +1,54 @@
 [
   {
+    "title": "President of Slovakia",
+    "paragraphs": [
+      "The President of the Slovak Republic (Slovak: Prezident Slovenskej republiky) is the head of state of Slovakia and the commander-in-chief of the Armed Forces.",
+      "The president is directly elected by the people for five years. They can serve up to two terms. The president's official residence is the Grassalkovich Palace in Bratislava.",
+      "The current president is Peter Pellegrini, who took office on 15 June 2024."
+    ],
+    "fetchedAt": "2026-12-20"
+  },
+  {
+    "title": "Rhacophorus spelaeus",
+    "paragraphs": [
+      "The cave-dwelling tree frog (Rhacophorus spelaeus) is a frog. Scientists have seen it in exactly one place, a limestone cave in Laos, 140 meters above sea level.",
+      "== First paper == Orlov NL; Gnophanxay S; Phimminith T; Phomphoumy K (2010). \"A new species of Rhacophorus (Amphibia: Anura: Rhacophoridae:Rhacophorinae) from Khammouan Province, Lao PDR\"."
+    ],
+    "fetchedAt": "2026-12-20"
+  },
+  {
+    "title": "James Hutton",
+    "paragraphs": [
+      "James Hutton MD (Edinburgh, (14 June 1726 – 26 March 1797) was a Scottish geologist, physician, naturalist, chemist and experimental farmer. Hutton studied in medicine, but never practised it.",
+      "Instead, he did scientific research, helped to start a chemical industry, and farmed his estate. He is one of the founders of modern geology. He saw the Earth as the product of natural forces.",
+      "What could be seen happening today, over long periods of time, could produce what we see in the rocks. His book on the Theory of the Earth set out theories of geology and geologic time.",
+      "These ideas supported the theories of plutonism and uniformitarianism. == Theory of rock formations == Hutton hit on a variety of ideas to explain the rock strata he saw around him.",
+      "According to Playfair he \"was in no haste to publish his theory; for he was one of those who are much more delighted with the contemplation of truth, than with the praise of having discovered it”.",
+      "After some 25 years of work, his Theory of the Earth was read to meetings of the Royal Society of Edinburgh in 1785."
+    ],
+    "fetchedAt": "2026-12-20"
+  },
+  {
+    "title": "Litoria hilli",
+    "paragraphs": [
+      "Litoria hilli is a frog from New Guinea. Male adult frogs are about 43. 6 to 49. 4 mm long from nose to rear end and females are 53. 8 to 54. 7 cm long.",
+      "Each frog has a spike on its nose and teeth on its upper jaw. Their front feet and hind feet are completely webbed and their toes have discs for climbing.",
+      "Their skins are yellow-brown, red-brown or dark green. They can have yellow or purple marks.",
+      "As of 2014, people had only seen Litoria hilli on one island in New Guinea, Sudest Island, and only on the west side of Mt. Rio. This is 130–410 meters above sea level.",
+      "Adults lay eggs on leaves above small bodies of water."
+    ],
+    "fetchedAt": "2026-12-20"
+  },
+  {
+    "title": "Boron arsenide",
+    "paragraphs": [
+      "Boron arsenide is a chemical compound made of boron and arsenic, with chemical formula BAs.",
+      "In theory, it would be a III-V semiconductor, and might work better than other semiconductors than silicon or gallium arsenide.",
+      "It is not used outside research because it is hard to make high-quality boron arsenide with the right crystal structure."
+    ],
+    "fetchedAt": "2026-12-20"
+  },
+  {
     "title": "It's Not Over (Daughtry song)",
     "paragraphs": [
       "\"It's Not Over\" is a 2006 debut single by American rock band Daughtry. It is the leading single from their debut studio album Daughtry.",
@@ -2848,48 +2897,6 @@
       "The spot is covered up when the frog is still. Unlike Cruziohyla calcarifer, it does not have dark brown marks on its underside.",
       "== Home == This frog lives in trees where the branches come together like a roof in forests and flood plains. The frog climbs down to lower branches when it is time to lay eggs.",
       "The female frog lays eggs in water in dead trees. People have also seen tadpoles in water storage lakes if there are enough trees nearby."
-    ],
-    "fetchedAt": "2026-11-25"
-  },
-  {
-    "title": "Tony Graziani",
-    "paragraphs": [
-      "Anthony Robert Graziani (born December 23, 1973) used to be an American football quarterback who played for the Atlanta Falcons in the National Football League (NFL).",
-      "== Other websites == Tony Graziani on Pro Football Reference Tony Graziani on databasefootball."
-    ],
-    "fetchedAt": "2026-11-25"
-  },
-  {
-    "title": "Oil pollution in the sea – level 3",
-    "paragraphs": [
-      "Severe oil pollution from damaged ships during the conflict involving Iran is threatening marine life and coastal communities across the Persian Gulf and the Strait of Hormuz.",
-      "According to the International Maritime Organization, 136 maritime incidents have been confirmed in the region, while Greenpeace reports that satellite monitoring has detected more than 500 oil slicks since the war."
-    ],
-    "fetchedAt": "2026-11-25"
-  },
-  {
-    "title": "Le Parisien",
-    "paragraphs": [
-      "Le Parisien (French pronunciation: ​[lə. pa. ʁi. zjɛ̃]; French for \"The Parisian\") is a French daily newspaper. It has both international and national news, and local news of Paris and its suburbs.",
-      "It is owned by LVMH Moët Hennessy Louis Vuitton SE, better known as LVMH."
-    ],
-    "fetchedAt": "2026-11-25"
-  },
-  {
-    "title": "Pass Christian, Mississippi",
-    "paragraphs": [
-      "Pass Christian is a city in Harrison County, Mississippi, United States, along the Gulf of Mexico. It is part of the Gulfport-Biloxi, Mississippi Metropolitan Statistical Area.",
-      "The population was 5,686 at the 2020 census."
-    ],
-    "fetchedAt": "2026-11-25"
-  },
-  {
-    "title": "(You Make Me Feel Like) A Natural Woman",
-    "paragraphs": [
-      "\"(You Make Me Feel Like) A Natural Woman\" is a 1967 song by Aretha Franklin. It was taken from her 12th studio album Lady Soul.",
-      "It went to number 8 in the United States, number 36 in Australia and number 11 in Canada. It was written by Carole King who recorded her version that went on to appear on her 1971 album Tapestry.",
-      "== Mary J. Blige version == In 1995, Mary J. Blige covered (You Make Me Feel Like) A Natural Woman for the television series New York Undercover.",
-      "It went to number 23 in the United Kingdom, number 61 in Scotland, number 95 in the United States, number 15 in New Zealand and number 46 in the Netherlands."
     ],
     "fetchedAt": "2026-11-25"
   }
