@@ -1,5 +1,84 @@
 [
   {
+    "title": "The best city to live in – level 3",
+    "paragraphs": [
+      "Copenhagen has been named the world’s most livable city for two consecutive years, largely thanks to focusing on creating high-quality public spaces accessible to everyone.",
+      "The newest example is KAI, a striking 133-million-euro waterfront swimming and water culture center designed by Japanese architects.",
+      "Despite featuring ten pools, a spa, and world-class architecture, admission starts at just 4 euros."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "Postal codes in Taiwan",
+    "paragraphs": [
+      "Postal codes (Chinese: 郵遞區號; pinyin: Yóudì qūhào; Pe̍h-ōe-jī: Iû-tē khu-hō) in Taiwan is a system of five six digit codes used by Chunghwa Post for postal service in the Republic of China.",
+      "There are 368 sets of three-digit codes for townships, county-controlled cities, districts (cities of Chiayi and Hsinchu have a single code covering all its districts) in Taiwan, and the uninhabited island groups of Dongsha (Pratas), Nansha (Spratly), and Diaoyutai (Senkaku) (currently controlled by Japan).",
+      "There are also codes for Kinmen and Matsu, the parts of Fujian Province controlled by the Republic of China."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "Vagrancy (biology)",
+    "paragraphs": [
+      "Vagrancy is a phenomenon in biology when animals appear very far from their normal range. These animals are called vagrants. The term accidental can be used as well.",
+      "There are a number of reasons for such animals to become a vagrant - such as weather conditions - but these causes are still rather confused.",
+      "Vagrancy is known to occur in birds, insects, mammals and turtles."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "Raven's Home",
+    "paragraphs": [
+      "Raven's Home is an American family sitcom television series. It was developed by Jed Elinoff and Scott Thomas. It originally aired on Disney Channel from July 21, 2017 to September 3, 2023.",
+      "It stars Raven-Symoné, Issac Ryan Brown, Navia Robinson, Jason Maybaum, Sky Katz, and Anneliese van der Pol for its first four seasons.",
+      "Raven-Symoné and Issac Ryan Brown returned for the fifth season, alongside Mykal-Michelle Harris, Felix Avitia, Emmy Liu-Wang and Rondell Sheridan."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "Tsarevich of Russia",
+    "paragraphs": [
+      "The title of Tsarevich of Russia was traditionally used by the heir apparent or heir presumptive in the Russian Empire. The title was used with the style Imperial Highness.",
+      "The title was usually only used by males due to females being prevented from succeeding the throne after Catherine the Great.",
+      "== Usage == It is often confused with \"tsarevich\", which is the title for any son of a tsar.",
+      "Normally, there was only one tsesarevich at a time (an exception was Grand Duke Constantine Pavlovich, who was accorded the title until death, even though law gave it to his nephew), and the title was used exclusively in Russia.",
+      "The title came to be used together with the formal style \"successor\" (Naslednik), as in \"His Imperial Highness the Successor Tsesarevich and Grand Duke\".",
+      "The wife of the Tsesarevich was the Tsesarevna. == Examples == His Imperial Highness Tsarevich Alexei Nikolaevich of Russia, Grand Duke of Russia. He used the title all his life."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "William Goldman",
+    "paragraphs": [
+      "William Goldman (August 12, 1931 – November 16, 2018) was an American novelist, playwright, and screenwriter. He was born in Chicago, Illinois.",
+      "He won two Academy Awards for his screenplays for Butch Cassidy and the Sundance Kid (1969) and again for All the President's Men (1976).",
+      "His other written works include his thriller novel Marathon Man and comedy-fantasy novel The Princess Bride, both of which Goldman made into a movie.",
+      "Goldman died in New York City on November 16, 2018 from pneumonia complicated by colon cancer, aged 87."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "Boeing 717",
+    "paragraphs": [
+      "The Boeing 717 was designed and managed by John Wolf and Jim Phillips starting in 1996 as the MD-95 and became a new twinjet airliner. It has two engines, which means that it is a twinjet.",
+      "It also only has two columns of seats, which makes it a narrow-body plane. The Boeing 717 was designed and sold by McDonnell Douglas when it was called the MD-95 and was designed from the DC-9.",
+      "The 717 can hold up to 117 passengers. It can fly for 2,060 nautical miles (3,820 kilometres). The 717 has two Rolls-Royce BR715 turbofan engines. The first MD-95 was ordered in October 1995.",
+      "Boeing bought McDonnell Douglas in 1997, which was before the first MD-95 was made. The first plane was finished in 1999, and it was called the Boeing 717. Boeing stopped making 717s in May 2006.",
+      "156 were made. == Development == === Background === Douglas Aircraft made their DC-9 to fly with the DC-8 in the early 1960s. The DC-9 was a brand new design.",
+      "It had two Pratt & Whitney JT8D turbofan engines at the back of the plane and a small wing. The DC-9 first flew in 1965. Airlines began to use it later that year. 976 DC-9s were made."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "title": "Robert C. O'Brien",
+    "paragraphs": [
+      "Robert Charles O'Brien (born June 18, 1966) is an American lawyer and politician. He has worked privately and with the United States government.",
+      "He was the 28th United States National Security Advisor from September 18, 2019 to January 20, 2021. He also is an ambassador with the U. S. Special Presidential Envoy for Hostage Affairs.",
+      "He is a partner at Larson O'Brien LLP, a Los Angeles-based boutique law firm. In November 2020, O'Brien was seen as a possible candidate for president in the 2024 election."
+    ],
+    "fetchedAt": "2026-12-22"
+  },
+  {
     "title": "The Turning Point",
     "paragraphs": [
       "The Turning Point is a 1977 American drama movie directed by Herbert Ross and starring Shirley MacLaine, Anne Bancroft, Tom Skerritt, Leslie Browne, Mikhail Baryshnikov, Martha Scott.",
@@ -2833,86 +2912,6 @@
       "He tries everything including some crazy stunts. The story continues in the hilarious sequel Worry Warts. The book did not sell very well.",
       "As of November 2007, the \"Misery Guts/Worry Warts\" combination was ranked #3,465,204 in books sold by Amazon. A television series was made based on this book.",
       "== References == == Other websites == Misery Guts on Amazon."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Jonathan Ive",
-    "paragraphs": [
-      "Jonathan Paul Ive (born on 27th February 1967) is an industrial designer. He studied design in the UK. He is a master of making consumer products look good. He worked at Apple from 1992 to mid-2010s.",
-      "It is believed/ reported that he now has US citizenship. He is involved in a wide range of projects including Ferrari, Airbnb, OpenAI and British Museum trusteeship."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Atlantis",
-    "paragraphs": [
-      "Atlantis is a name for a fictional, large island or small continent that was in the Atlantic Ocean many years before it sank into the depth of the found by Antharjalam sea.",
-      "The name Atlantis first appears in the writings of Herodotus - he describes the western ocean as \"Sea of Atlantis.",
-      "\" Then, one generation later, Atlantis is described in detail in the stories Timaeus and Critias by the Greek philosopher Plato.",
-      "He used this story to help explain his ideas about government and philosophy. Plato was the only ancient writer who wrote specific things about Atlantis.",
-      "According to Plato, the Atlanteans lived 9000 years before his own time and were half human and half god. They created a very good human society.",
-      "When they stopped being good people and did bad things, the gods sent earthquakes and fire to destroy Atlantis."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Skin Deep (The Stranglers song)",
-    "paragraphs": [
-      "\"Skin Deep\" is a 1984 song by English rock band The Stranglers and is the lead single from their 8th studio album Aural Sculpture.",
-      "It went to number 11 in Ireland and Australia, number 15 in the United Kingdom, number 17 in Belgium, number 19 in New Zealand and number 21 in the Netherlands.",
-      "== Track listings == === 7\" singles === A. \"Skin Deep\" the – 3:55 B. \"Here and There\" – 4:21 === 12\" single === A. \"Skin Deep\" (Extended Version) – 7:12 B1. \"Here and There\" – 4:21 B2."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Hamilton (2020 movie)",
-    "paragraphs": [
-      "Hamilton is a 2020 American musical movie which is a live recording of the 2015 Broadway musical. It was directed and produced by Thomas Kail and produced, written, and composed by Lin-Manuel Miranda.",
-      "Miranda also stars as first Treasury Secretary and Founding Father Alexander Hamilton, along with the musical's original principal Broadway cast.",
-      "Hamilton was originally planned for theatrical release on October 15, 2021; however, in response to the COVID-19 pandemic, the movie had a digital worldwide release on Disney+ on July 3, 2020.",
-      "The movie received strong critical reviews."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Vasishthiputra Vasusena",
-    "paragraphs": [
-      "Vasishthiputra Vasusena, celebrated in his Nagarjunakonda inscription as Narayana (The Divine King), stands as the supreme sovereign of the Abhira-Satavahana dynasty in the early 3rd century CE.",
-      "His reign marks the glorious pinnacle of Satavahana imperial tradition under its legitimate Abhira lineage, ruling an empire that extended from present-day Maharashtra to the coastal regions of Andhra Pradesh."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Orellana Province",
-    "paragraphs": [
-      "Orellana (Spanish pronunciation: [oɾeˈʝana]) is an inland province of Ecuador. The capital is Puerto Francisco de Orellana (also known as Coca).",
-      "It was created on July 30, 1998, from part of Napo Province. == Cantons == The province is divided into four cantons.",
-      "The following table lists each with its population at the 2001 census, its area in square kilometres (km²), and the name of the canton seat or capital."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Pseudophilautus newtonjayawardanei",
-    "paragraphs": [
-      "Newton Jayawardane's shrub frog (Pseudophilautus newtonjayawardanei) is a frog. It lives in Sri Lanka.",
-      "Scientists have seen it in exactly one place: Sripada Peak in the Peak Wilderness, between 1800 and 2000 meters above sea level. The adult female frog is 38. 4 mm long from nose to rear end.",
-      "The skin of the frog's back is the color of bronze metal. There is a white stripe in the middle of the back. There are dark brown stripes sideways from the eyes to where the legs meet the body.",
-      "There is a dark brown mark between the eyes. There are small bronze marks on the nose and face. The sides of the body are lighter in color with green and brown and white spots.",
-      "There are brown marks on the legs. The ends of the toes are almost white in color. The webbed skin is also off-white. This frog lives in cloud forests where the branches come together like a roof.",
-      "People have seen it sitting on leaves 8 m above the ground. Like other frogs in Pseudophilautus, this frog hatches from its egg as a small frog. It never swims as a tadpole."
-    ],
-    "fetchedAt": "2026-11-27"
-  },
-  {
-    "title": "Antiphon the Sophist",
-    "paragraphs": [
-      "Antiphon was an Ancient Greek philosopher, who lived in the 5th century BC. He is also known as Antiphon of Athens or Antiphon the Sophist, in English. His identity is not known.",
-      "At the end of the 5th century, there were many people named Antiphon in Athens: There was a person that was writer, orator, and politician,called Antiphon the Orator.",
-      "People do not agree if this was the same person as the philosopher. There was also a poet writing tragedies, a fortune-teller, and a person helping people make sense of their dreams.",
-      "Three works are attributed to Antiphon the Sophist On Truth (Peri aletheias) - only known in parts, no complete copy exists On common sense (Perí homonoías) On politics (Politikos) - almost nothing survives of this speech attributed to him.",
-      "On dreams (Perí kríseōs oneírōn) is probably not the work of Antiphon the Sophist.",
-      "Antiphon was also a mathematician: By inscribing polygons on a circle he was able to give an upper and lower limit for the value of Pi. This was later used when people tried to square the circle."
     ],
     "fetchedAt": "2026-11-27"
   }
