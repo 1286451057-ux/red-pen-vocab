@@ -1,5 +1,80 @@
 [
   {
+    "title": "Pianist plays in the mountains – level 3",
+    "paragraphs": [
+      "Chinese pianist Lang Lang gave a piano performance at Jungfraujoch, the highest railway station in Europe. The artist wished to promote cultural exchanges between China and Europe with music.",
+      "At a height of 4,158 meters above the sea, Jungfraujoch is a famous scenic spot and snow sports resort. It is also an important summit of the Bernese Alps."
+    ],
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "title": "Jenson Button",
+    "paragraphs": [
+      "Jenson Alexander Lyons Button, MBE (born 19 January 1980 in Frome, Somerset) is a British Formula One driver currently signed to McLaren Mercedes.",
+      "Button won the Formula One World Drivers' Champion in 2009. His father John Button (1943–2014) was a racing driver.",
+      "== Formula One == In 2000, Button joined the BMW WilliamsF1 Team at the age of 20, with Ralf Schumacher. He became the youngest driver to score a point at the Brazilian Grand Prix.",
+      "He scored points six times during 2000, his highest place finish being in Germany where he finished fourth. His highest place on the grid for the start of the race was 3rd position in Belgium.",
+      "He scored 12 points that year, and finished 8th in the championship. In 2001, he changed teams to the Benetton team, and raced alongside Giancarlo Fisichella. He did not have much success.",
+      "His best finish was 5th place at Hockenheim. Some people thought that Button would move teams because of his bad results, but stayed at the team for 2002, which was now called Renault."
+    ],
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "title": "Coat of arms of Belize",
+    "paragraphs": [
+      "The Coat of Arms of Belize began to be used when Belize became independent. The current coat of arms is only slightly different from that used when Belize was a British colony.",
+      "The border is a circle of twenty-five leaves. Inside the circle is a mahogany tree. There are the tools of a woodcutter and a ship.",
+      "These show the importance of mahogany in the 18th and 19th century Belizean economy. The shield is supported by two wood-cutters of different races. The one on the left is holding an axe.",
+      "The one on the right is holding an oar. Again this shows the importance of the mahogany and its importance to boat building. At the bottom is the national motto: SUB UMBRA FLOREO.",
+      "This means \"Under the Shade I Flourish\". The Flag of Belize has the coat of arms in its centre."
+    ],
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "title": "Hari Bansha Acharya",
+    "paragraphs": [
+      "Hari Bansha Acharya (Nepali: हरिवंश आचार्य; born November 12, 1957) also known by his character Haribahadur, is a Nepalese actor, comedian, singer and writer.",
+      "He is one of the most successful and respected comedians in the Nepalese entertainment industry. He is known for his method acting. He and Madan Krishna Shrestha make up the comedy duo Maha Jodi.",
+      "He is well known for being able to play different kinds of parts.",
+      "He is also a professional writer and has written famous books called China Haraeko Manche and Hari Bahadur After the death of his first wife, he married his second wife, Ramila Pathak."
+    ],
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "title": "Linear search",
+    "paragraphs": [
+      "Linear search or sequential search is a method to find an item in a list. It is a search algorithm. == Algorithm == Start out with a list, L which may have the item that we want to look for.",
+      "If the list L is empty, then the list has nothing. The list does not have the item that we are looking for, so we stop here. If the list L is not empty, we look at all the elements in the list.",
+      "For each element: If the element equals the item that we are looking for, the list has the item in question, so we will stop here and return the position in the list that has the element that we are looking for.",
+      "If not, we will go on to the next element. When we reached the end of the list and still have not found the element that we are looking for, then the list does not have the item that we want.",
+      "== Implementation == In the Java programming language, linear search looks like this. This method has two parameters: an array of integers and the item we are looking for (also an integer).",
+      "It says the location in the array if it finds the item. If it does not find it, it says -1. Implementing a linear search in ."
+    ],
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "title": "Demography",
+    "paragraphs": [
+      "Demography studies the statistics of human populations. Demography is usually used to study dynamic (constantly changing) populations.",
+      "It covers the study of the size, structure and distribution of these populations and the changes in these populations due to births, deaths, migration and emigration.",
+      "Demography can also be applied to entire groups defined by nationality, religion and ethnicity.",
+      "Formal demography limits its object of study to the measurement of populations processes, while the more broad field of social demography population studies also analyze the relationships between economic, social, cultural and biological processes influencing a population."
+    ],
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "title": "Thames Barrier",
+    "paragraphs": [
+      "The Thames Barrier is the world's second-largest movable flood barrier, after the Oosterscheldekering in the Netherlands. It is downstream of central London.",
+      "Its purpose is to prevent London from being flooded by exceptionally high tides and storm surges moving up from the North Sea.",
+      "It is raised (closed) only during high tide; at ebb tide it is lowered to release the water which backs up behind it.",
+      "The barrier's northern bank is in the London Borough of Newham and its southern bank is in the London Borough of Greenwich.",
+      "The report of Hermann Bondi into the North Sea flood of 1953 affecting parts of the Thames Estuary and parts of London was what led to the building of the barrier.",
+      "== Geography == === Geographical weather system === London is vulnerable to flooding."
+    ],
+    "fetchedAt": "2026-12-26"
+  },
+  {
     "title": "Zabryna Guevara",
     "paragraphs": [
       "Zabryna Guevara (born January 12, 1972) is an American television and theater actress. She is known for playing the role of Melania Ortiz in 3 lbs and Sarah Essen in Gotham.",
@@ -2845,76 +2920,5 @@
       "This means the party is Galician nationalist."
     ],
     "fetchedAt": "2026-12-03"
-  },
-  {
-    "title": "Enrique Floriano Millan",
-    "paragraphs": [
-      "Enrique Floriano Millan (born October 9, 1982 in Lorca, Murcia) is a swimmer from Spain. He has a disability: he is blind and is also a B2/S12 type swimmer. He raced at the 2000 Summer Paralympics.",
-      "He was the number one swimmer in the 400 meter freestyle and 200 meter individual medley race. He was the number two swimmer in the 100 meter backstroke race.",
-      "He was in the number three team in the 4 x 100 meter medley Relay 49 Points race. He raced at the 2004 Summer Paralympics.",
-      "He was the number two swimmer in the 400 meter freestyle and in the 4 x 100 meter medley Relay 49 Points race. He was the number three swimmer in the 200 meter individual medley race.",
-      "He raced at the 2008 Summer Paralympics. He was the number two swimmer in the 400 meter freestyle race. He raced at the 2012 Summer Paralympics.",
-      "He was the number two swimmer in the 400 meter freestyle race. He got a job with help from the Employment HPOD PROAD Program, which is helped by ONCE."
-    ],
-    "fetchedAt": "2026-12-03"
-  },
-  {
-    "title": "Michael Sinterniklaas",
-    "paragraphs": [
-      "Michael Tremain Sinterniklaas (born August 13, 1972) is a French-born American voice actor, ADR director and script writer who has provided voices for a number of English language versions of Japanese anime films and television series, as well as cartoons and video games.",
-      "He has worked for Studiopolis, Funimation, 4K Media, Central Park Media, Bandai Entertainment, Viz Media and Media Blasters.",
-      "He is the founder and owner of NYAV Post, a Bi-coastal studio in New York City and Los Angeles, which dubbed many different anime titles and recording several original prelay works."
-    ],
-    "fetchedAt": "2026-12-03"
-  },
-  {
-    "title": "Spoon",
-    "paragraphs": [
-      "A spoon is a tool for eating. It is usually used for eating foods that are like liquids (like soup and yogurt), and it can also be used for stirring. Humans use spoons every day.",
-      "Some solids (like cereal and ice cream) are also usually eaten with spoons. A ladle is a bigger type of serving spoon used for soup, stew, or other foods. There are many different types of spoons.",
-      "There are dessert spoons, soup spoons, baby spoons, teaspoons, tablespoons and others. There are also spoons that are collector items and are worth a lot of money.",
-      "Some musicians even use two spoons as a musical instrument like a castanet. Spoons have been used as tools for eating since Paleolithic times.",
-      "Prehistoric peoples probably used shells, or small pieces of wood as spoons. Both the Greek and Latin words for spoon come from the word cochlea, which is a spiral-shaped snail shell.",
-      "The Anglo-Saxon word spoon, means a chip or splinter of wood."
-    ],
-    "fetchedAt": "2026-12-03"
-  },
-  {
-    "title": "Is it safe to eat mold? – level 3",
-    "paragraphs": [
-      "Molds are microscopic fungi whose spores constantly search for moisture, nutrients, and suitable temperatures, which makes fresh groceries an ideal target.",
-      "Once a spore lands on food such as berries, tomatoes, or bread, it grows a branching network of hyphae that releases enzymes to break down nutrients, usually completing its life cycle within a few days."
-    ],
-    "fetchedAt": "2026-12-02"
-  },
-  {
-    "title": "Argentina does not want an oil project – level 3",
-    "paragraphs": [
-      "A UN-backed international maritime tribunal has rejected Argentina’s attempt to stop a major oil exploration project near the Falkland Islands.",
-      "Argentina asked to stop the Sea Lion oil venture, located roughly 200 kilometers from the islands, and argued that drilling would cause irreversible harm while sovereignty over the British overseas territory remains disputed."
-    ],
-    "fetchedAt": "2026-12-02"
-  },
-  {
-    "title": "Bundesarbeitsgericht",
-    "paragraphs": [
-      "The Bundesarbeitsgericht or Federal Labour Court is the German federal supreme court of appeals for cases of labour law.",
-      "This includes \"individual\" labour law (mostly about contracts of employment) and \"collective\" (more than one) labour law (e. g. cases about strikes and collective bargaining).",
-      "The court hears cases from the Landesarbeitsgerichte (Superior State Labour Courts), which, in turn, are the courts of appeals against decisions of the Arbeitsgerichte (ordinary State Labour Courts).",
-      "The Bundesarbeitsgericht is in the city of Erfurt."
-    ],
-    "fetchedAt": "2026-12-02"
-  },
-  {
-    "title": "Earwig",
-    "paragraphs": [
-      "Earwigs is the name given to a group of insects called Dermaptera. They are characterized by wings they can fold under short, leather-like forewings. There are about 1800 species of earwigs.",
-      "They do not seem to spread any disease, or harm humans in any way. Most of them are 10-14mm long, but some species can reach 80mm. Most earwigs are omnivores as they also eat some insect larvae.",
-      "== Physical Characteristics == All earwigs are insects. All earwigs have three body parts, head, thorax, and abdomen. Earwigs are about the same size as a peanut.",
-      "Earwigs are dark brown, red, or black. Earwigs use their antennae for smelling and feeling. Their antennae are attached to their head. All earwigs look a little flat.",
-      "Earwigs have thin back wings that are covered by thick forewings. They don’t fly often. Some earwigs have stripes on the thorax and abdomen. All earwigs have six hooked legs.",
-      "Male earwigs have curved cerci(which are little pinchers to grab food) and females have straight cerci on their abdomen."
-    ],
-    "fetchedAt": "2026-12-02"
   }
 ]
