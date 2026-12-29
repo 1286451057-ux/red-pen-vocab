@@ -1,5 +1,49 @@
 [
   {
+    "title": "Amy Lee",
+    "paragraphs": [
+      "Amy Lynn Lee (born December 13, 1981) is an American singer-songwriter and musician. She is the co-founder, lead vocalist, keyboardist and main songwriter of the rock band Evanescence.",
+      "She is a classically trained pianist and a multi-instrumentalist. Lee was musically influenced by composers and artists of different genres.",
+      "Lee is the main lyricist and composer of Evanescence since its start. Since 2009, she and the band have co-written the music, starting with the band's self-titled third album.",
+      "Lee won the National Music Publisher's Association's Songwriter Icon Award in 2008. Lee is the spokesperson of the Epilepsy Foundation. She started a campaign called \"Out of the Shadows\".",
+      "She advocates for the \"To Write Love on Her Arms\" organization.",
+      "She was chosen as the 2012 recipient of the Luella Bennack award at United Cerebral Palsy's 11th annual Women Who Care luncheon for her community projects and social impact."
+    ],
+    "fetchedAt": "2026-12-29"
+  },
+  {
+    "title": "Lillan Westli",
+    "paragraphs": [
+      "Lillan Elisabeth Westli (born 15 February 1972) is a Norwegian speed skater. She represented Norway and Kongsvinger Idrettslag. She won the 1989 Norwegian Championships, in relay.",
+      "She competed at the 2000/2001 ISU Speed Skating World Cup, and 2001/2002 ISU Speed Skating World Cup."
+    ],
+    "fetchedAt": "2026-12-29"
+  },
+  {
+    "title": "Bill Belichick",
+    "paragraphs": [
+      "William Belichick (born April 16, 1952) is an American football coach. He was the head coach of the New England Patriots, a team in the National Football League (NFL).",
+      "Many people think he is one of the best football coaches ever. He has won six Super Bowls as a head coach, all of them with the Patriots.",
+      "He also won two Super Bowls as a coach for the New York Giants. Belichick started coaching in 1975. In 1985, he became the coach for the New York Giants' defense.",
+      "He worked with Bill Parcells on the Giants. Parcells and Belichick won two Super Bowls together. In 1991, Belichick left the Giants. He became the head coach of the Cleveland Browns.",
+      "He coached the Browns for five seasons. He was fired from the Browns in 1995. He joined the New York Jets, but left the team after one day.",
+      "He became the head coach of the New England Patriots on January 27, 2000. Belichick was hired as the head coach at the University of North Carolina in December 2024."
+    ],
+    "fetchedAt": "2026-12-29"
+  },
+  {
+    "title": "Drug addiction",
+    "paragraphs": [
+      "Drug addiction, also called substance dependence or dependence syndrome, is a condition where a person feels a strong need to take a drug. Addiction also involves other behaviors.",
+      "These include finding it difficult to control the need to use the drug and feeling the use of the drug to be more important than more normal things such as family or work.",
+      "When the person does not use the drug for an amount of time, they may suffer from withdrawal. When a person is addicted, they are usually addicted to a class (a specific kind) of drug.",
+      "For example: Heroin is a drug that is in the Opiate class. Which means that a person addicted to Heroin may also be seen to have an addiction to other opiates such as Morphine.",
+      "A person who may easily become addicted to drugs is said to have an addictive personality. The Diagnostic and Statistical Manual of Mental Disorders defines drug addiction as a mental disorder.",
+      "Drug addiction is often linked with other mental disorders. == Symptoms == Neglecting responsibilities at school, work, or home in favor of drug. Wanting to quit using drugs, but being unable to stop."
+    ],
+    "fetchedAt": "2026-12-29"
+  },
+  {
     "title": "Emily in Paris ends – level 3",
     "paragraphs": [
       "As Netflix’s Emily in Paris prepares for its sixth and final season, the hit show leaves behind a notable economic and cultural footprint in France.",
@@ -2896,42 +2940,5 @@
       "With the 2009 model year, BMW started making the second-generation Z4 at BMW's Regensburg, Germany plant as a retractable hardtop roadster. In 2009, the BMW Z4 II won the Red Dot Design Award."
     ],
     "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Oruge tree frog",
-    "paragraphs": [
-      "The Oruge tree frog (Litoria modica) is a frog from the island of New Guinea.",
-      "Scientists saw it in between 1500 and 2000 meters above sea level in the mountains in the middle of Papua New Guinea and the Owen Stanley Mountains, but they did not see it on the Huon Peninsula.",
-      "Scientists think it may also live in Indonesia."
-    ],
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "Chuck Morse",
-    "paragraphs": [
-      "Chuck Morse (born October 11, 1960) is an American politician. He was the President of the New Hampshire Senate from 2020 to 2022. Morse is a Republican.",
-      "He represents New Hampshire's 22nd State Senate district. He was Acting Governor of New Hampshire for two days until Chris Sununu's became governor on January 5, 2017.",
-      "Morse replaced Maggie Hassan because quit being governor to join the United States Senate on January 3, 2017. In July 2023, Morse announced his candidacy for governor in the 2024 election."
-    ],
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "title": "British Rail Class 221",
-    "paragraphs": [
-      "The Class 221 SuperVoyager is a train currently used by Avanti West Coast and CrossCountry in the United Kingdom.",
-      "They were built by Bombardier Transportation between 2000 and 2002 for the British train operating companies Virgin CrossCountry and Virgin West Coast.",
-      "The first Class 221 SuperVoyager entered traffic between Birmingham and Brighton on 12 April 2002.",
-      "The Class 221 SuperVoyagers are similar to the Class 220 Voyager units, but they are built with a tilting mechanism offering up to six degrees of tilt to allow faster speeds on curved tracks.",
-      "They have a maximum speed of 125 mph (200 km/h)."
-    ],
-    "fetchedAt": "2026-12-05"
-  },
-  {
-    "title": "Millie Gibson",
-    "paragraphs": [
-      "Amelia Eve Gibson (born 19 June 2004) is an English actress.",
-      "She is best known as Kelly Neelan in the soap opera Coronation Street (2019–2022), and Ruby Sunday in the science fiction series Doctor Who (2023–present)."
-    ],
-    "fetchedAt": "2026-12-05"
   }
 ]
